@@ -8,7 +8,7 @@ I'm a full-stack developer in Bangkok with about a year and a half of profession
 
 **I'm looking for a full-time full-stack role, in Bangkok or remote.**
 
-**[Portfolio](https://oat1122.github.io/Nutthawut/)** &nbsp;·&nbsp; **[CV](https://oat1122.github.io/Nutthawut/cv/resumeV3.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/nutthawut-phosritong)** &nbsp;·&nbsp; **[Email](mailto:nutthawut1.pho@gmail.com)**
+**[Portfolio](https://oat1122.github.io/Nutthawut/)** &nbsp;·&nbsp; **[CV](https://oat1122.github.io/Nutthawut/cv/resumeV3.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/nutthawut-phosrithong-a554312b1/)** &nbsp;·&nbsp; **[Email](mailto:nutthawut1.pho@gmail.com)**
 
 <br clear="right" />
 
