@@ -1,96 +1,82 @@
-<img src="./hero.svg" alt="Nutthawut Phosrithong, Lead Developer. ERP, AI and SEO for Thai SMEs." width="100%" />
+<img src="./hero.svg" alt="Nutthawut Phosrithong, full-stack developer. From the first database table to the live server." width="100%" />
 
-<p align="center">
-  <a href="https://oat1122.github.io/Nutthawut/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="mailto:nutthawut1.pho@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-  Bangkok, Thailand 🇹🇭
-</p>
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="A black and white cat hammering away at a laptop" width="240" align="right" />
 
-## Hi, I'm Nutthawut 👋
+### I turn messy day-to-day work into software people actually use.
 
-I build the software small businesses run on. For about a year and a half I've worked across two Bangkok companies at the same time: **Thana Plus**, a custom apparel manufacturer, and **SEO Prime**, a search marketing agency.
+I'm a full-stack developer in Bangkok with about a year and a half of professional experience. I've already led a three-person team, built most of an ERP that around 40 people rely on every day, and shipped AI tools that do real work.
 
-At Thana Plus I lead a three-person dev team. I plan the architecture, write a lot of the code, and look after the servers once it's live. My favourite part is sitting with the people who'll use a system, seeing the spreadsheet they've been fighting with, and replacing it with something better.
+**I'm looking for a full-time full-stack role, in Bangkok or remote.**
 
-Most of that work lives in private repos, so here's the tour.
+**[Portfolio](https://oat1122.github.io/Nutthawut/)** &nbsp;·&nbsp; **[CV](https://oat1122.github.io/Nutthawut/cv/resumeV3.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/nutthawut-phosritong)** &nbsp;·&nbsp; **[Email](mailto:nutthawut1.pho@gmail.com)**
 
-## 🏭 Systems that run the business
+<br clear="right" />
 
-The ERP covers **10 modules** and is used by **around 40 people every day**.
+## <img src="./icons/strengths.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; What I bring to a team
 
-| System | What it does | Built with |
+**I own things end to end.** I talk to the people with the problem, design the database, build the API and the interface, deploy it, and fix it when something breaks.
+
+**I can lead and still write code.** I set the technical direction for a small team, review the trade-offs, and stay hands-on.
+
+**I learn what the job needs.** I started with Laravel and React. Since then I've shipped work in Next.js, NestJS, Go, Python and Rust.
+
+<br />
+
+## <img src="./icons/work.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; Work I'm proud of
+
+The code is private, but I'm happy to walk you through any of it.
+
+### <img src="./icons/erp.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; A factory ERP used by about 40 people a day
+Custom clothing orders come with endless details. I built most of a 10-module system that carries each order from sales to the production floor, along with the paperwork behind it.<br />
+`Laravel` `React` `MariaDB` &nbsp; [Read the case study →](https://oat1122.github.io/Nutthawut/work/thanaplus/)
+
+### <img src="./icons/ai.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; An AI hub that knows the business
+One place for chat, document search and content writing. It can also answer questions using ERP data, and the database itself decides what each person is allowed to see.<br />
+`Go` `Python` `Next.js` `PostgreSQL + pgvector` `NATS`
+
+### <img src="./icons/crm.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; A CRM that tells sales who to call today
+It keeps customers graded from A to D, brings the urgent follow-ups to the top, and keeps the full history when a customer moves between teams.<br />
+`Next.js` `NestJS` `Drizzle` &nbsp; [Read the case study →](https://oat1122.github.io/Nutthawut/work/crm/)
+
+### <img src="./icons/gateway.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; A shared gateway for self-hosted AI models
+It runs open models on cloud GPUs and shares them fairly, so one long job doesn't hold up everyone else.<br />
+`Rust` `React` `Ollama`
+
+<br />
+
+## <img src="./icons/sites.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; Sites you can open right now
+
+I treat SEO as part of building a site well: fast pages, clean HTML, structured data, and content that answers what people searched for.
+
+| Site | What it is | Built with |
 |:--|:--|:--|
-| **Factory ERP** | Takes a custom clothing order from sales, through the worksheet, to the production floor | Laravel, React, MySQL, now also Next.js and NestJS |
-| **CRM** | Grades customers A to D and tells sales who to call today | Next.js, NestJS, Drizzle |
-| **Accounting** | Quotations, invoices and receipts, with PDFs that render Thai properly | Next.js, Drizzle, MariaDB |
-| **Stock** | Barcode scanning on mobile, job reservations and a 3D warehouse map | Next.js, NestJS, Three.js |
-| **Executive dashboard** | Shows management where jobs and money are right now | Next.js, NestJS, Recharts |
-| **SEO reporting** | Client reports and a shared workspace for the agency team | Next.js, Prisma, Socket.IO |
-
-## 🤖 AI that does a real job
-
-I use AI where it takes repetitive work off someone's plate.
-
-- **A company AI hub.** Chat, document search (RAG) and content tools in one place. It can answer questions from ERP data, and Postgres enforces what each role is allowed to see. Go, Python, Next.js, pgvector and NATS.
-- **A content pipeline.** Articles go from draft to live site without anyone copying and pasting.
-- **Our own model gateway.** Open models running on cloud GPUs, shared with the team through a gateway written in Rust.
-- **Cost controls.** Token usage is logged per job, with daily limits to keep the bill predictable.
-
-```mermaid
-flowchart LR
-  A[Topic] --> B[AI hub writes<br/>article and images]
-  B --> C[Commit to<br/>the site's repo]
-  C --> D[GitHub Actions<br/>builds the site]
-  D --> E[Live page]
-```
-
-## 🔎 SEO, from the code up
-
-I treat SEO as an engineering problem first. That means static or server-rendered HTML, one clear search intent per page, clean canonicals and sitemaps, structured data, sensible internal links, and images that don't wreck the loading time. I also work on how content gets found in AI search, not just the classic results page.
-
-These are live, so have a look:
-
-| Site | What it is | Framework |
-|:--|:--|:--|
-| [thanaplus.com](https://thanaplus.com) | Main company site | Next.js |
-| [thanaplusgarment.com](https://thanaplusgarment.com) | CUTSIDE, clothing production for brands | Astro |
-| [thanaplusshirt.com](https://thanaplusshirt.com) | YOUR TEE, custom T-shirts | Astro |
-| [thanaplusfactory.com](https://thanaplusfactory.com) | Dusit Garment Works, factory catalogue | Astro |
+| [thanaplusshirt.com](https://thanaplusshirt.com) | Custom T-shirt catalogue | Astro |
+| [thanaplusgarment.com](https://thanaplusgarment.com) | Clothing production for brands | Astro |
+| [thanaplusfactory.com](https://thanaplusfactory.com) | Factory catalogue | Astro |
 | [tnpshirt.com](https://tnpshirt.com) | Shirt and uniform order planner | Astro |
-| [seoprime-th.com](https://seoprime-th.com) | SEO agency site, rebuilt from WordPress | Astro |
+| [thanaplus.com](https://thanaplus.com) | Manufacturer's main site | Next.js |
+| [seoprime-th.com](https://seoprime-th.com) | SEO agency site | Astro |
 
-**Google PageSpeed performance, October 2026**
+I ran the first two through Google PageSpeed in December 2026. They scored **95** and **92** for mobile performance, **100** and **99** on desktop, and **100** for accessibility, best practices and SEO.
 
-| Site | Mobile | Desktop |
-|:--|:-:|:-:|
-| thanaplusshirt.com | **98** | **100** |
-| thanaplusgarment.com | **96** | **100** |
+<br />
 
-Both scored 100 for accessibility, best practices and SEO.
+## <img src="./icons/tools.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; My toolbox
 
-I've also built websites for clients beyond Thana Plus, including a clinic and a chemical company.
+<img src="https://skillicons.dev/icons?i=ts,go,py,php,rust,nextjs,react,astro,tailwind,nestjs,laravel,fastapi,postgres,mysql,prisma,docker,githubactions,linux,nginx&perline=10" alt="TypeScript, Go, Python, PHP, Rust, Next.js, React, Astro, Tailwind CSS, NestJS, Laravel, FastAPI, PostgreSQL, MySQL, Prisma, Docker, GitHub Actions, Linux, nginx" />
 
-## 🧰 What I work with
+On the AI side: document search (RAG), LLM APIs, self-hosted models, and keeping an eye on what it all costs.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-14202b?style=flat-square&logo=typescript)
-![Go](https://img.shields.io/badge/Go-14202b?style=flat-square&logo=go)
-![Python](https://img.shields.io/badge/Python-14202b?style=flat-square&logo=python)
-![PHP](https://img.shields.io/badge/PHP-14202b?style=flat-square&logo=php)
-![Rust](https://img.shields.io/badge/Rust-14202b?style=flat-square&logo=rust&logoColor=ffb454)
+<br />
 
-![Next.js](https://img.shields.io/badge/Next.js-14202b?style=flat-square&logo=nextdotjs)
-![React](https://img.shields.io/badge/React-14202b?style=flat-square&logo=react)
-![Astro](https://img.shields.io/badge/Astro-14202b?style=flat-square&logo=astro)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14202b?style=flat-square&logo=tailwindcss)
-![NestJS](https://img.shields.io/badge/NestJS-14202b?style=flat-square&logo=nestjs&logoColor=E0234E)
-![Laravel](https://img.shields.io/badge/Laravel-14202b?style=flat-square&logo=laravel)
+## <img src="./icons/contact.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; Let's talk
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14202b?style=flat-square&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-14202b?style=flat-square&logo=mysql)
-![Docker](https://img.shields.io/badge/Docker-14202b?style=flat-square&logo=docker)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14202b?style=flat-square&logo=githubactions)
-![Linux](https://img.shields.io/badge/Linux_VPS-14202b?style=flat-square&logo=linux)
+<img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" alt="A black cat calmly filing its nails" width="180" align="left" hspace="20" />
 
-## ☕ Say hello
+Hiring, or just curious how something here works?
 
-Got a process that's held together by spreadsheets and chat messages? I'd love to hear about it: **[nutthawut1.pho@gmail.com](mailto:nutthawut1.pho@gmail.com)**
+**[nutthawut1.pho@gmail.com](mailto:nutthawut1.pho@gmail.com)**
+
+The coffee's on me.
+
+<sub>Pictured: me, waiting patiently for your email.</sub>

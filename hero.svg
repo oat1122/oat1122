@@ -1,26 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
-<title id="t">Nutthawut Phosrithong, Lead Developer</title>
-<desc id="d">A T-shirt being stitched in thread, with a code symbol on the chest.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+<title id="t">Nutthawut Phosrithong, full-stack developer</title>
+<desc id="d">A black and white cat works at a laptop beside a steaming cup of coffee.</desc>
 <style>
-text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
-.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
-.st{fill:none;stroke:#ffb454;stroke-width:4;stroke-linecap:round;stroke-dasharray:14 10;animation:run 1.6s linear infinite}
-.th{fill:none;stroke:#ffb454;stroke-width:3;stroke-linecap:round;stroke-dasharray:14 10;animation:run 1.6s linear infinite}
-.code{animation:glow 3.2s ease-in-out infinite}
-.cur{animation:blink 1.1s steps(1) infinite}
-@keyframes run{to{stroke-dashoffset:-24}}
-@keyframes glow{50%{opacity:.55}}
-@keyframes blink{50%{opacity:0}}
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#17150f}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+.tail{transform-origin:1092px 352px;animation:sway 3.6s ease-in-out infinite}
+.s{fill:none;stroke:#fff8e6;stroke-width:7;stroke-linecap:round;stroke-dasharray:46 60;animation:rise 3s linear infinite}
+.s2{animation-delay:-1.4s}
+.pl{animation:tap .5s ease-in-out infinite alternate}
+.pr{animation:tap .5s ease-in-out -.5s infinite alternate}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+@keyframes sway{50%{transform:rotate(9deg)}}
+@keyframes rise{to{stroke-dashoffset:-106}}
+@keyframes tap{to{transform:translateY(-6px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="1200" height="400" rx="20" fill="#14202b"/>
-<path class="th" d="M64 334H690C760 334 742 236 806 214"/>
-<text class="m" x="64" y="88" font-size="22" fill="#7fd1c7">coffee2code<tspan class="cur" fill="#ffb454"> _</tspan></text>
-<text x="60" y="166" font-size="62" font-weight="700" fill="#f4efe6">Nutthawut</text>
-<text x="60" y="232" font-size="62" font-weight="700" fill="#f4efe6">Phosrithong</text>
-<text x="64" y="286" font-size="25" fill="#b9c6cf">Lead Developer. ERP, AI and SEO for Thai SMEs.</text>
-<path d="M905 66 806 112 768 214 832 238 850 204V346H1070V204L1088 238 1152 214 1114 112 1015 66C1000 104 920 104 905 66Z" fill="#1e3140" stroke="#35505f" stroke-width="3" stroke-linejoin="round"/>
-<path class="st" d="M900 82 816 122 784 206 824 221 862 160V334H1058V160L1096 221 1136 206 1104 122 1020 82"/>
-<path class="st" d="M893 86C915 124 1005 124 1027 86"/>
-<g class="code" fill="none" stroke="#7fd1c7" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M922 194 892 224 922 254M998 194 1028 224 998 254M974 184 946 264"/></g>
+<clipPath id="c"><rect width="1200" height="420" rx="24"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="420" fill="#f5b83d"/>
+<circle cx="930" cy="226" r="188" fill="#f9cd6c"/>
+<text x="64" y="142" font-size="70" font-weight="800" letter-spacing="-1.5">Nutthawut</text>
+<text x="64" y="216" font-size="70" font-weight="800" letter-spacing="-1.5">Phosrithong</text>
+<text x="66" y="276" font-size="30" font-weight="600">Full-stack developer</text>
+<text x="66" y="316" font-size="24">From the first database table to the live server.</text>
+<path class="tail" d="M1030 352C1092 362 1142 322 1118 266" fill="none" stroke="#17150f" stroke-width="26" stroke-linecap="round"/>
+<path d="M812 360C806 268 850 226 930 226S1054 268 1048 360Z" fill="#17150f"/>
+<path d="M884 246C894 300 966 300 976 246L968 360H892Z" fill="#fff8e6"/>
+<path d="M838 150 834 52Q836 42 846 49L902 92H958L1014 49Q1024 42 1026 52L1022 150C1026 212 984 246 930 246S834 212 838 150Z" fill="#17150f"/>
+<path d="M850 76 852 118 882 97ZM1010 76 1008 118 978 97Z" fill="#e58f7b"/>
+<path d="M930 112C922 146 906 164 884 180C866 214 898 240 930 240S994 214 976 180C954 164 938 146 930 112Z" fill="#fff8e6"/>
+<g class="eye"><ellipse cx="887" cy="152" rx="17" ry="18" fill="#d8dd5a"/><ellipse cx="889" cy="153" rx="7" ry="13" fill="#17150f"/><circle cx="893" cy="146" r="4" fill="#fff"/></g>
+<g class="eye"><ellipse cx="973" cy="152" rx="17" ry="18" fill="#d8dd5a"/><ellipse cx="971" cy="153" rx="7" ry="13" fill="#17150f"/><circle cx="975" cy="146" r="4" fill="#fff"/></g>
+<path d="M920 184H940L930 195Z" fill="#e58f7b" stroke="#e58f7b" stroke-width="4" stroke-linejoin="round"/>
+<path d="M930 197V204M930 204C926 214 912 214 908 207M930 204C934 214 948 214 952 207" fill="none" stroke="#17150f" stroke-width="4" stroke-linecap="round"/>
+<path d="M868 192 814 184M868 204 816 210M992 192 1046 184M992 204 1044 210" stroke="#fff8e6" stroke-width="3" stroke-linecap="round"/>
+<rect y="356" width="1200" height="64" fill="#17150f"/>
+<path d="M828 262H1032Q1042 262 1043 272L1050 356H810L817 272Q818 262 828 262Z" fill="#3b6f6a"/>
+<path d="M914 292 896 310 914 328M946 292 964 310 946 328" fill="none" stroke="#fff8e6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="pl"><rect x="838" y="246" width="44" height="30" rx="15" fill="#fff8e6"/></g>
+<g class="pr"><rect x="978" y="246" width="44" height="30" rx="15" fill="#fff8e6"/></g>
+<path class="s" d="M718 270C700 246 738 232 718 206S736 172 720 150"/>
+<path class="s s2" d="M748 270C730 246 768 232 748 206S766 172 750 150"/>
+<path d="M772 300H784A18 18 0 0 1 784 336H768" fill="none" stroke="#fff8e6" stroke-width="10"/>
+<path d="M690 286H776V326Q776 356 746 356H720Q690 356 690 326Z" fill="#fff8e6"/>
+</g>
 </svg>
