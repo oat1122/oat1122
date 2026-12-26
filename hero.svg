@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+<title id="t">Nutthawut Phosrithong, Lead Developer</title>
+<desc id="d">A T-shirt being stitched in thread, with a code symbol on the chest.</desc>
+<style>
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.st{fill:none;stroke:#ffb454;stroke-width:4;stroke-linecap:round;stroke-dasharray:14 10;animation:run 1.6s linear infinite}
+.th{fill:none;stroke:#ffb454;stroke-width:3;stroke-linecap:round;stroke-dasharray:14 10;animation:run 1.6s linear infinite}
+.code{animation:glow 3.2s ease-in-out infinite}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes run{to{stroke-dashoffset:-24}}
+@keyframes glow{50%{opacity:.55}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="400" rx="20" fill="#14202b"/>
+<path class="th" d="M64 334H690C760 334 742 236 806 214"/>
+<text class="m" x="64" y="88" font-size="22" fill="#7fd1c7">coffee2code<tspan class="cur" fill="#ffb454"> _</tspan></text>
+<text x="60" y="166" font-size="62" font-weight="700" fill="#f4efe6">Nutthawut</text>
+<text x="60" y="232" font-size="62" font-weight="700" fill="#f4efe6">Phosrithong</text>
+<text x="64" y="286" font-size="25" fill="#b9c6cf">Lead Developer. ERP, AI and SEO for Thai SMEs.</text>
+<path d="M905 66 806 112 768 214 832 238 850 204V346H1070V204L1088 238 1152 214 1114 112 1015 66C1000 104 920 104 905 66Z" fill="#1e3140" stroke="#35505f" stroke-width="3" stroke-linejoin="round"/>
+<path class="st" d="M900 82 816 122 784 206 824 221 862 160V334H1058V160L1096 221 1136 206 1104 122 1020 82"/>
+<path class="st" d="M893 86C915 124 1005 124 1027 86"/>
+<g class="code" fill="none" stroke="#7fd1c7" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M922 194 892 224 922 254M998 194 1028 224 998 254M974 184 946 264"/></g>
+</svg>

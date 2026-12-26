@@ -1,84 +1,96 @@
-<h1 align="center">Hi 👋, I'm Nutthawut Phosrithong</h1>
-<h3 align="center">Full-Stack Developer · End-to-End Builder · Bangkok, Thailand 🇹🇭</h3>
+<img src="./hero.svg" alt="Nutthawut Phosrithong, Lead Developer. ERP, AI and SEO for Thai SMEs." width="100%" />
 
 <p align="center">
-  <a href="https://oat1122.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-  <a href="mailto:nutthawut1.pho@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=oat1122&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
+  <a href="https://oat1122.github.io/Nutthawut/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="mailto:nutthawut1.pho@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  Bangkok, Thailand 🇹🇭
 </p>
 
----
+## Hi, I'm Nutthawut 👋
 
-### 🧑‍💻 About Me
+I build the software small businesses run on. For about a year and a half I've worked across two Bangkok companies at the same time: **Thana Plus**, a custom apparel manufacturer, and **SEO Prime**, a search marketing agency.
 
-I'm a **Full-Stack Developer** with **1 year of professional experience**, specializing in **end-to-end project ownership**. As a solo developer, I handle the entire software lifecycle — from gathering user requirements and designing databases, to hands-on coding, deployment, and continuous iteration based on feedback.
+At Thana Plus I lead a three-person dev team. I plan the architecture, write a lot of the code, and look after the servers once it's live. My favourite part is sitting with the people who'll use a system, seeing the spreadsheet they've been fighting with, and replacing it with something better.
 
-- 🏭 Currently the **sole developer** of a large-scale **ERP system** at a textile factory — managing **10 business modules** and **~40 daily users**
-- 🤖 Exploring **AI integration**, especially **RAG systems** (LangChain, OpenAI) and Thai-language NLP
-- ⚡ **Tech-agnostic** — comfortable picking up new stacks quickly (recently: Next.js 16, NestJS, Drizzle ORM, Go)
-- 📫 Reach me at **nutthawut1.pho@gmail.com**
+Most of that work lives in private repos, so here's the tour.
 
----
+## 🏭 Systems that run the business
 
-### 🚀 Featured Project — TNP-FormHelpers (Internal ERP)
+The ERP covers **10 modules** and is used by **around 40 people every day**.
 
-A mission-critical ERP system I built and maintain solo for a custom apparel factory.
+| System | What it does | Built with |
+|:--|:--|:--|
+| **Factory ERP** | Takes a custom clothing order from sales, through the worksheet, to the production floor | Laravel, React, MySQL, now also Next.js and NestJS |
+| **CRM** | Grades customers A to D and tells sales who to call today | Next.js, NestJS, Drizzle |
+| **Accounting** | Quotations, invoices and receipts, with PDFs that render Thai properly | Next.js, Drizzle, MariaDB |
+| **Stock** | Barcode scanning on mobile, job reservations and a 3D warehouse map | Next.js, NestJS, Three.js |
+| **Executive dashboard** | Shows management where jobs and money are right now | Next.js, NestJS, Recharts |
+| **SEO reporting** | Client reports and a shared workspace for the agency team | Next.js, Prisma, Socket.IO |
 
-| Module | Highlight |
-|---|---|
-| 🗂️ **MaxSupply** | Drag-and-drop Kanban + Calendar with a custom "Work Points" engine for production load |
-| 💰 **Accounting** | Full Quotation → Invoice → Receipt flow with Thai law–compliant docs, audit logs, PDF caching |
-| 👥 **CRM & Lead Mgmt** | Pool-based lead allocation, Thai-address parser, KPI tracking |
-| 📋 **Worksheet** | Custom Thai-rendering PDF generator + complex apparel sub-models |
-| 🔐 **Security & RBAC** | Two-tier access control with strict API resource policies |
+## 🤖 AI that does a real job
 
----
+I use AI where it takes repetitive work off someone's plate.
 
-### 🛠️ Tech Stack
+- **A company AI hub.** Chat, document search (RAG) and content tools in one place. It can answer questions from ERP data, and Postgres enforces what each role is allowed to see. Go, Python, Next.js, pgvector and NATS.
+- **A content pipeline.** Articles go from draft to live site without anyone copying and pasting.
+- **Our own model gateway.** Open models running on cloud GPUs, shared with the team through a gateway written in Rust.
+- **Cost controls.** Token usage is logged per job, with daily limits to keep the bill predictable.
 
-**Languages**
+```mermaid
+flowchart LR
+  A[Topic] --> B[AI hub writes<br/>article and images]
+  B --> C[Commit to<br/>the site's repo]
+  C --> D[GitHub Actions<br/>builds the site]
+  D --> E[Live page]
+```
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## 🔎 SEO, from the code up
 
-**Frontend**
+I treat SEO as an engineering problem first. That means static or server-rendered HTML, one clear search intent per page, clean canonicals and sitemaps, structured data, sensible internal links, and images that don't wreck the loading time. I also work on how content gets found in AI search, not just the classic results page.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+These are live, so have a look:
 
-**Backend**
+| Site | What it is | Framework |
+|:--|:--|:--|
+| [thanaplus.com](https://thanaplus.com) | Main company site | Next.js |
+| [thanaplusgarment.com](https://thanaplusgarment.com) | CUTSIDE, clothing production for brands | Astro |
+| [thanaplusshirt.com](https://thanaplusshirt.com) | YOUR TEE, custom T-shirts | Astro |
+| [thanaplusfactory.com](https://thanaplusfactory.com) | Dusit Garment Works, factory catalogue | Astro |
+| [tnpshirt.com](https://tnpshirt.com) | Shirt and uniform order planner | Astro |
+| [seoprime-th.com](https://seoprime-th.com) | SEO agency site, rebuilt from WordPress | Astro |
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+**Google PageSpeed performance, October 2026**
 
-**Database & ORM**
+| Site | Mobile | Desktop |
+|:--|:-:|:-:|
+| thanaplusshirt.com | **98** | **100** |
+| thanaplusgarment.com | **96** | **100** |
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
+Both scored 100 for accessibility, best practices and SEO.
 
-**AI & Data**
+I've also built websites for clients beyond Thana Plus, including a clinic and a chemical company.
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+## 🧰 What I work with
 
-**Tools**
+![TypeScript](https://img.shields.io/badge/TypeScript-14202b?style=flat-square&logo=typescript)
+![Go](https://img.shields.io/badge/Go-14202b?style=flat-square&logo=go)
+![Python](https://img.shields.io/badge/Python-14202b?style=flat-square&logo=python)
+![PHP](https://img.shields.io/badge/PHP-14202b?style=flat-square&logo=php)
+![Rust](https://img.shields.io/badge/Rust-14202b?style=flat-square&logo=rust&logoColor=ffb454)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-14202b?style=flat-square&logo=nextdotjs)
+![React](https://img.shields.io/badge/React-14202b?style=flat-square&logo=react)
+![Astro](https://img.shields.io/badge/Astro-14202b?style=flat-square&logo=astro)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14202b?style=flat-square&logo=tailwindcss)
+![NestJS](https://img.shields.io/badge/NestJS-14202b?style=flat-square&logo=nestjs&logoColor=E0234E)
+![Laravel](https://img.shields.io/badge/Laravel-14202b?style=flat-square&logo=laravel)
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14202b?style=flat-square&logo=postgresql)
+![MySQL](https://img.shields.io/badge/MySQL-14202b?style=flat-square&logo=mysql)
+![Docker](https://img.shields.io/badge/Docker-14202b?style=flat-square&logo=docker)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14202b?style=flat-square&logo=githubactions)
+![Linux](https://img.shields.io/badge/Linux_VPS-14202b?style=flat-square&logo=linux)
 
+## ☕ Say hello
+
+Got a process that's held together by spreadsheets and chat messages? I'd love to hear about it: **[nutthawut1.pho@gmail.com](mailto:nutthawut1.pho@gmail.com)**
