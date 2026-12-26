@@ -71,12 +71,8 @@ On the AI side: document search (RAG), LLM APIs, self-hosted models, and keeping
 
 ## <img src="./icons/contact.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; Let's talk
 
-<img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" alt="A black cat calmly filing its nails" width="180" align="left" hspace="20" />
+Hiring, or just curious how something here works? Write to me at **[nutthawut1.pho@gmail.com](mailto:nutthawut1.pho@gmail.com)**. The coffee's on me.
 
-Hiring, or just curious how something here works?
-
-**[nutthawut1.pho@gmail.com](mailto:nutthawut1.pho@gmail.com)**
-
-The coffee's on me.
+<img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" alt="A black cat calmly filing its nails" width="200" />
 
 <sub>Pictured: me, waiting patiently for your email.</sub>
